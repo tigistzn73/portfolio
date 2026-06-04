@@ -1,0 +1,246 @@
+/* =========================
+   GLOBAL
+========================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#081b29;
+    color:white;
+    line-height:1.6;
+    padding-top:80px;
+    transition:0.3s;
+}
+
+/* =========================
+   DARK / LIGHT MODE
+========================= */
+
+body.light{
+    background:#f4f7fb;
+    color:#111;
+}
+
+body.light header{
+    background:white;
+}
+
+body.light nav ul li a{
+    color:#111;
+}
+
+/* =========================
+   HEADER
+========================= */
+
+header{
+    position:fixed;
+    top:0;
+    width:100%;
+    background:#051129;
+    z-index:1000;
+}
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 8%;
+}
+
+.logo{
+    color:#00eeff;
+    font-size:28px;
+    font-weight:bold;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+}
+
+nav ul li{
+    margin-left:25px;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+}
+
+nav ul li a:hover{
+    color:#00eeff;
+}
+
+/* =========================
+   SECTION ANIMATION FIX
+========================= */
+
+section{
+    padding:140px 8% 80px;
+    opacity:0;
+    transform:translateY(50px);
+    transition:0.8s ease;
+}
+
+section.show{
+    opacity:1;
+    transform:translateY(0);
+}
+
+/* =========================
+   HOME
+========================= */
+
+.home{
+    min-height:100vh;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    flex-wrap:wrap;
+    gap:40px;
+}
+
+.home-content h1{
+    font-size:55px;
+    color:#00eeff;
+}
+
+.home-img img{
+    width:320px;
+    height:320px;
+    border-radius:50%;
+    border:5px solid #00eeff;
+}
+
+/* =========================
+   TITLE
+========================= */
+
+.title{
+    text-align:center;
+    font-size:45px;
+    margin-bottom:40px;
+}
+
+.title span{
+    color:#00eeff;
+}
+
+/* =========================
+   SKILLS (ANIMATED BARS)
+========================= */
+
+.skills-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:20px;
+}
+
+.card{
+    background:#112e42;
+    padding:20px;
+    border-radius:12px;
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+/* SKILL BAR */
+.bar{
+    width:100%;
+    height:10px;
+    background:#0b2233;
+    border-radius:20px;
+    margin-top:10px;
+    overflow:hidden;
+}
+
+.bar span{
+    display:block;
+    height:100%;
+    width:0;
+    background:#00eeff;
+    transition:2s;
+}
+
+/* =========================
+   PROJECTS
+========================= */
+
+.project-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.project{
+    position:relative;
+    overflow:hidden;
+    border-radius:10px;
+}
+
+.project img{
+    width:100%;
+    display:block;
+    transition:0.4s;
+}
+
+.project:hover img{
+    transform:scale(1.1);
+}
+
+/* =========================
+   CONTACT
+========================= */
+
+form{
+    max-width:600px;
+    margin:auto;
+}
+
+input, textarea{
+    width:100%;
+    padding:12px;
+    margin:10px 0;
+    border:none;
+    background:#112e42;
+    color:white;
+}
+
+button{
+    width:100%;
+    padding:12px;
+    background:#00eeff;
+    border:none;
+    cursor:pointer;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media(max-width:900px){
+    .home{
+        text-align:center;
+        justify-content:center;
+    }
+
+    nav{
+        flex-direction:column;
+    }
+}.category-title{
+    color:#00eeff;
+    font-size:22px;
+    margin:30px 0 15px;
+    border-left:4px solid #00eeff;
+    padding-left:10px;
+}
